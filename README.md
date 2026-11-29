@@ -1,8 +1,8 @@
-# Ex.No.5-Building-and-Training-a-CNN
-## Building and Training a CNN: Use a framework like TensorFlow or PyTorch to build and train a CNN
-## Aim :To build and train a CNN 
+Ex.No.5-Building-and-Training-a-CNN
+Building and Training a CNN: Use a framework like TensorFlow or PyTorch to build and train a CNN
+Aim :To build and train a CNN 
 
-## Procedure
+Procedure
 Step 1: Import Libraries
 •	import tensorflow.keras for CNN layers and models
 •	import matplotlib.pyplot for visualisation
@@ -90,7 +90,7 @@ plt.ylabel('Loss')
 plt.legend()
 plt.show()
 
-## Model Accuracy Graph:
+Model Accuracy Graph:
 •	The training accuracy increases steadily with each epoch, showing that the model is learning patterns from the data.
 •	Validation accuracy also improves but starts to level off after some epochs.
 •	The small gap between training and validation accuracy suggests the model generalizes reasonably well, with only mild overfitting toward the end.
@@ -122,9 +122,9 @@ for i in range(5):
     <img width="554" height="396" alt="image" src="https://github.com/user-attachments/assets/81232b25-568e-4453-af4a-daa8ecb71eae" />
     <img width="554" height="299" alt="image" src="https://github.com/user-attachments/assets/d91e0a8a-5280-4886-8f58-2533d33104f2" />
     <img width="554" height="284" alt="image" src="https://github.com/user-attachments/assets/be9212f4-4e6e-4f71-b3f8-43a953665c83" />
-   ##  Conclusion:
+Conclusion:
 Thus successfully implemented and trained a CNN to recognize objects across ten distinct categories using the CIFAR 10 dataset.
-
+https://colab.research.google.com/drive/1Kwa_6vFH6hon8-obpL_ptZ3t4WywSwgt#scrollTo=_bnAmJOI5Eb2
 
 
 
